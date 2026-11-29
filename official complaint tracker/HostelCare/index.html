@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostelCare | Smart Hostel Complaint Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+    <header class="login-banner">
+        <div class="brand-lockup">
+            <div class="brand-icon">HC</div>
+            <div>
+                <div class="brand-title">HostelCare</div>
+                <div class="brand-subtitle">Smart Hostel Complaint Management System</div>
+            </div>
+        </div>
+        <span class="badge badge-progress">University Resident Portal</span>
+    </header>
+
+    <main class="login-wrapper">
+        <section class="login-hero">
+            <span class="hero-tag">Resident Support &amp; Maintenance</span>
+            <h1>Fast, Transparent Hostel Issue Resolution</h1>
+            <p>
+                Submit hostel maintenance requests, track real-time repair progress,
+                and stay updated with instant warden remarks and status notifications.
+            </p>
+            <div class="hero-features">
+                <div class="hero-feature-box">
+                    <strong>1-Minute Filing</strong>
+                    <span>Raise electrical, plumbing, Wi-Fi, or room issues anytime.</span>
+                </div>
+                <div class="hero-feature-box">
+                    <strong>Status Timeline</strong>
+                    <span>Track every step from Pending to Staff Assignment and Resolution.</span>
+                </div>
+                <div class="hero-feature-box">
+                    <strong>Warden Console</strong>
+                    <span>Assign technicians, prioritize urgent tasks, and post remarks.</span>
+                </div>
+                <div class="hero-feature-box">
+                    <strong>Offline Ready</strong>
+                    <span>Runs cleanly in your browser using LocalStorage persistence.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="login-card">
+            <div class="login-card-header">
+                <h2>Portal Sign In</h2>
+                <p class="muted-text">Select your role and enter your campus credentials.</p>
+            </div>
+
+            <div class="role-tabs" role="tablist" aria-label="Login Role">
+                <button type="button" class="role-tab active" data-role="student">Student Login</button>
+                <button type="button" class="role-tab" data-role="warden">Warden Login</button>
+            </div>
+
+            <div id="loginError" class="alert-error hidden" role="alert"></div>
+
+            <form id="loginForm" autocomplete="off">
+                <div class="form-group">
+                    <label for="loginUserId" id="userIdLabel" class="form-label">Student Registration ID</label>
+                    <input
+                        type="text"
+                        id="loginUserId"
+                        class="form-control"
+                        placeholder="e.g. 12304567"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword" class="form-label">Password</label>
+                    <div class="password-input-wrap">
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            class="form-control"
+                            placeholder="Enter your password"
+                            required
+                        >
+                        <button type="button" id="togglePassword" class="password-toggle">Show</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Sign In to HostelCare</button>
+            </form>
+
+            <div class="demo-box">
+                <div class="demo-box-title">Demo Accounts</div>
+                <div class="demo-credentials-grid">
+                    <div class="demo-cred-card">
+                        <strong>Student (Aviral Jain)</strong>
+                        <p>ID: <code>12304567</code><br>Pass: <code>student123</code></p>
+                        <button type="button" id="fillStudentDemo" class="btn btn-outline-primary btn-sm btn-block">
+                            Fill Student Demo
+                        </button>
+                    </div>
+                    <div class="demo-cred-card">
+                        <strong>Warden (Chief Office)</strong>
+                        <p>ID: <code>WARDEN-01</code><br>Pass: <code>admin123</code></p>
+                        <button type="button" id="fillWardenDemo" class="btn btn-outline-primary btn-sm btn-block">
+                            Fill Warden Demo
+                        </button>
+                    </div>
+                </div>
+                <button type="button" id="resetDemoDataBtn" class="btn btn-secondary btn-sm btn-block">
+                    Reset Demo Data in LocalStorage
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="login-footer">
+        HostelCare &mdash; Frontend-Only Campus Hostel Complaint Management Demo
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
